@@ -4,6 +4,8 @@ import userEvent from '@testing-library/user-event';
 
 import MainContent from './MainContent';
 
+// added some comment to skip the event
+
 describe('MainContent', () => {
   it('should render a button', () => {
     render(<MainContent />);
