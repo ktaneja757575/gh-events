@@ -1,5 +1,9 @@
 name: Events Demo 1
-on: ...   # collapsed in your editor; the real triggers are hidden here
+on:
+  pull_request:
+    types: 
+      - opened
+  workflow_dispatch:
 jobs:
   deploy:
     runs-on: ubuntu-latest
