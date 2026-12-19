@@ -14,7 +14,7 @@ on:
       - 'dev*'
       - 'feat/**'
     paths-ignore:
-      - '.github/workfows/*'
+      - '.github/workflows/*'
 jobs:
   deploy:
     runs-on: ubuntu-latest
